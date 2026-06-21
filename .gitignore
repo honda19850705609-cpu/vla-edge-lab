@@ -1,0 +1,26 @@
+# python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# models / weights / data (live on Drive or are re-downloaded)
+*.safetensors
+*.bin
+*.pt
+*.pth
+models/
+checkpoints/
+data/
+outputs/
+
+# sim / eval artifacts
+*.mp4
+*.gif
+rollouts/
+logs/
+*.hdf5
+
+# os
+.DS_Store
